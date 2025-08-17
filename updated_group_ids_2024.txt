@@ -1,0 +1,123 @@
+# ========================================
+# UPDATED .ENV FILE - WORKING GROUP IDs
+# Generated from successful group check: 2024-12-19
+# ========================================
+# Copy these GROUP_* lines to your .env file
+
+# ========================================
+# Bot Configuration (keep your existing values)
+# ========================================
+TELEGRAM_TOKEN=your_telegram_bot_token_here
+ALI_APP_KEY=your_aliexpress_app_key
+ALI_APP_SECRET=your_aliexpress_app_secret
+ALI_ACCESS_TOKEN=your_access_token_if_needed
+ALI_TRACKING_ID=your_tracking_id_if_needed
+OPENROUTER_API_KEY=your_openrouter_api_key
+OPENROUTER_MODEL=openai/gpt-4o-mini
+OPENROUTER_BASE_URL=https://openrouter.ai/api/v1
+DATABASE_URL=sqlite:///una_bot.db
+
+# ========================================
+# TELEGRAM GROUPS - VERIFIED WORKING IDs
+# ========================================
+# ✅ These 17 groups are confirmed working (tested 2024-12-19):
+
+# 🏠 Smart Home / הבית החכם מאלי 🏠📦
+GROUP_SMARTHOME=-4891575132
+
+# 📱 Phone Accessories / אלי אביזרים לנייד📱  
+GROUP_PHONE_ACCESSORIES=-4964007688
+
+# 🎯 Tactical Gear / ציוד טקטי מאלי אקספרס
+GROUP_TACTICAL=-1002341908355
+
+# 🐕 Pets / עולם החיות מאלי
+GROUP_PETS=-4850539341
+
+# 💪 Fitness & Health / עולם הכושר והבריאות AliExspress
+GROUP_FITNESS=-4932727385
+
+# 🎁 Gifts / 🎁 SmartGift – לגבר ולאישה
+GROUP_GIFTS=-4634347110
+
+# 🏕️ Outdoor Gear / מטיילים חכם עם AliExpress
+GROUP_OUTDOOR_GEAR=-4976976609
+
+# 📚 Study Supplies / חוזרים ללימודים – בלי לשבור ת׳כיס 🎓🎒
+GROUP_STUDY=-4808067958
+
+# 🧸 Toys & Games / כיף מאלי – משחקים וצעצועים
+GROUP_TOYS=-4901039980
+
+# 👗 Modesty & Beauty / טעם של צניעות והיופי
+GROUP_MODESTY_BEAUTY=-4914390386
+
+# 🎮 Gaming / גיימינג באלי 🎮
+GROUP_GAMING=-4866068699
+
+# 💄 Makeup / האיפור שלך
+GROUP_MAKEUP=-4920168444
+
+# 🏢 Office & Home / עיצוב יעיל לבית ולמשרד
+GROUP_OFFICE_HOME=-1002859746493
+
+# 👔 Men's Clothing / גברים בסטייל
+GROUP_MENS_CLOTHING=-4855309358
+
+# 🔥 Hebrew Deals / מטיסים דילים שווים מאלי אקספרס
+GROUP_DEALS_HEB=-1002467323109
+
+# 💥 English Deals / SmartShopperAli
+GROUP_DEALS_EN=-1002383774699
+
+# 🤫 Secret Deals / קניות סודיות מאלי
+GROUP_SECRET_DEALS=-1002893749915
+
+# ========================================
+# ⚠️ MISSING GROUPS - NEED TO BE ADDED
+# ========================================
+# These 2 groups are not configured and need to be set up:
+
+# 🔧 Tools / כלי עבודה - NOT CONFIGURED
+# Add the bot to your tools group and get the ID
+# GROUP_TOOLS=YOUR_TOOLS_GROUP_ID_HERE
+
+# 🎣 Fishing Gear / ציוד דיגיטלי - NOT CONFIGURED  
+# Add the bot to your fishing/digital gear group and get the ID
+# GROUP_FISHING_GEAR=YOUR_FISHING_GEAR_GROUP_ID_HERE
+
+# ========================================
+# SUMMARY
+# ========================================
+# ✅ Working Groups: 17/19 (89.5%)
+# ❌ Missing Groups: 2/19 (10.5%)
+# 
+# Status: MOSTLY READY - only 2 groups need to be configured
+#
+# Next Steps:
+# 1. Copy the GROUP_* lines above to your .env file
+# 2. Add your bot to the missing groups (tools, fishing_gear)
+# 3. Get their IDs using: python check_all_group_ids.py
+# 4. Add the missing GROUP_TOOLS and GROUP_FISHING_GEAR lines
+#
+# ========================================
+# BACKUP OF WORKING IDs (for reference)
+# ========================================
+# If you need to restore these IDs later, here they are:
+# smarthome: -4891575132 (הבית החכם מאלי 🏠📦)
+# phone_accessories: -4964007688 (אלי אביזרים לנייד📱)
+# tactical: -1002341908355 (ציוד טקטי מאלי אקספרס)
+# pets: -4850539341 (עולם החיות מאלי)
+# fitness: -4932727385 (עולם הכושר והבריאות AliExspress)
+# gifts: -4634347110 (🎁 SmartGift – לגבר ולאישה)
+# outdoor_gear: -4976976609 (מטיילים חכם עם AliExpress)
+# study: -4808067958 (חוזרים ללימודים – בלי לשבור ת׳כיס 🎓🎒)
+# toys: -4901039980 (כיף מאלי – משחקים וצעצועים)
+# modesty_beauty: -4914390386 (טעם של צניעות והיופי)
+# gaming: -4866068699 (גיימינג באלי 🎮)
+# makeup: -4920168444 (האיפור שלך)
+# office_home: -1002859746493 (עיצוב יעיל לבית ולמשרד)
+# mens_clothing: -4855309358 (גברים בסטייל)
+# deals_heb: -1002467323109 (מטיסים דילים שווים מאלי אקספרס)
+# deals_en: -1002383774699 (SmartShopperAli)
+# secret_deals: -1002893749915 (קניות סודיות מאלי)

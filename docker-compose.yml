@@ -1,0 +1,45 @@
+version: "3.9"
+
+services:
+  una-bot:
+    build: .
+    container_name: una-bot
+    env_file: .env
+    restart: always
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    depends_on:
+      - db
+    networks:
+      - una-network
+
+  db:
+    image: postgres:16-alpine
+    container_name: una-db
+    environment:
+      POSTGRES_DB: una_bot
+      POSTGRES_USER: una
+      POSTGRES_PASSWORD: una_password
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    restart: always
+    networks:
+      - una-network
+    ports:
+      - "5432:5432"
+
+  # Optional: Redis for caching (uncomment if needed)
+  # redis:
+  #   image: redis:7-alpine
+  #   container_name: una-redis
+  #   restart: always
+  #   networks:
+  #     - una-network
+
+volumes:
+  db_data:
+
+networks:
+  una-network:
+    driver: bridge 

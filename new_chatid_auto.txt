@@ -1,0 +1,30 @@
+# ========================================
+# NEW CHAT IDs - Live scan
+# ========================================
+# Generated: 08/08/2025 10:26
+# Copy GROUP_* lines into your .env
+
+# gifts
+GROUP_GIFTS=-1002699464209
+
+# makeup
+GROUP_MAKEUP=-1002607501851
+
+# mens_clothing
+GROUP_MENS_CLOTHING=-1002824257114
+
+# modesty_beauty
+GROUP_MODESTY_BEAUTY=-1002836438141
+
+# outdoor_gear
+GROUP_OUTDOOR_GEAR=-1002809222574
+
+# pets
+GROUP_PETS=-1002472457558
+
+# study
+GROUP_STUDY=-1002730985573
+
+# toys
+GROUP_TOYS=-1002772425538
+

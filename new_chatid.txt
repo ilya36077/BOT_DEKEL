@@ -1,0 +1,75 @@
+# ========================================
+# NEW CHAT IDs - עדכוני מיגרציות טלגרם
+# ========================================
+# נוצר אוטומטית - מלא/י את ה-NEW CHAT ID היכן שמסומן ועתיק/י ל-.env
+
+# קבוצות עם NEW CHAT ID מאומת (מעודכן):
+# --------------------------------------
+# גיימינג (gaming)
+GROUP_GAMING=-1002796619405  # MIGRATED from old ID
+
+# בית חכם (smarthome)
+GROUP_SMARTHOME=-1002839540516  # MIGRATED from old ID
+
+# אביזרים לנייד (phone_accessories)
+GROUP_PHONE_ACCESSORIES=-1002894563208  # MIGRATED from old ID
+
+# כושר ובריאות (fitness)
+GROUP_FITNESS=-1002781339538  # MIGRATED from old ID
+
+
+# קבוצות שעדיין מציגות 'Group migrated to supergroup' – נדרש למלא NEW CHAT ID:
+# --------------------------------------------------------------------------------
+# עולם חיות (pets)
+GROUP_PETS=NEW_CHAT_ID_HERE  # לדוגמה פורמט: -100247xxxxxxxx
+
+# מתנות (gifts)
+GROUP_GIFTS=NEW_CHAT_ID_HERE  # לדוגמה פורמט: -100269xxxxxxxx
+
+# ציוד לטיולים (outdoor_gear)
+GROUP_OUTDOOR_GEAR=NEW_CHAT_ID_HERE  # לדוגמה פורמט: -100280xxxxxxxx
+
+# ציוד ללימודים (study)
+GROUP_STUDY=NEW_CHAT_ID_HERE  # לדוגמה פורמט: -100273xxxxxxxx
+
+# משחקים וצעצועים (toys)
+GROUP_TOYS=NEW_CHAT_ID_HERE  # לדוגמה פורמט: -100277xxxxxxxx
+
+# צניעות ויופי (modesty_beauty)
+GROUP_MODESTY_BEAUTY=NEW_CHAT_ID_HERE  # לדוגמה פורמט: -100283xxxxxxxx
+
+# איפור (makeup)
+GROUP_MAKEUP=NEW_CHAT_ID_HERE  # לדוגמה פורמט: -100260xxxxxxxx
+
+# אופנה לגברים (mens_clothing)
+GROUP_MENS_CLOTHING=NEW_CHAT_ID_HERE  # לדוגמה פורמט: -100282xxxxxxxx
+
+
+# קבוצות שלא דווחו כמגרטות כעת (להשאיר כמו שיש אם עובד):
+# --------------------------------------------------------
+# ציוד טקטי (tactical)
+# GROUP_TACTICAL=<ה-ID הנוכחי שלך>
+
+# משרד ובית (office_home)
+# GROUP_OFFICE_HOME=<ה-ID הנוכחי שלך>
+
+# מבצעים בעברית (deals_heb)
+# GROUP_DEALS_HEB=<ה-ID הנוכחי שלך>
+
+# מבצעים באנגלית (deals_en)
+# GROUP_DEALS_EN=<ה-ID הנוכחי שלך>
+
+# מבצעים סודיים (secret_deals)
+# GROUP_SECRET_DEALS=<ה-ID הנוכחי שלך>
+
+# (אופציונלי) כלים (tools) / ציוד דיג (fishing_gear) אם קיימים
+# GROUP_TOOLS=<אם יש קבוצה חדשה>
+# GROUP_FISHING_GEAR=<אם יש קבוצה חדשה>
+
+
+# הוראות:
+# 1) מלא/י את ה-NEW CHAT ID לכל קבוצה עם NEW_CHAT_ID_HERE (מספר מלא שמתחיל ב-100-)
+# 2) העתק/י את כל שורות ה-GROUP_* לקובץ .env
+# 3) טען/י מחדש הגדרות והריץ/י בדיקת פרסום
+#    - בדיקה: python test_posting_real.py (אפשרות 2 או 3)
+#    - או: python simple_post_test.py (אפשרות 2)

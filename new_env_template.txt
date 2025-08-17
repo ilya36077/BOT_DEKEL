@@ -1,0 +1,140 @@
+# ========================================
+# COMPLETE .ENV TEMPLATE FOR TELEGRAM BOT
+# Copy this content to your .env file
+# ========================================
+# Generated: 2024-12-19
+# After group ID changes - update with your new IDs
+
+# ========================================
+# Bot Configuration
+# ========================================
+TELEGRAM_TOKEN=your_telegram_bot_token_here
+
+# AliExpress Official SDK Configuration  
+ALI_APP_KEY=your_aliexpress_app_key
+ALI_APP_SECRET=your_aliexpress_app_secret
+ALI_ACCESS_TOKEN=your_access_token_if_needed
+ALI_TRACKING_ID=your_tracking_id_if_needed
+
+# OpenRouter AI Configuration
+OPENROUTER_API_KEY=your_openrouter_api_key
+OPENROUTER_MODEL=openai/gpt-4o-mini
+OPENROUTER_BASE_URL=https://openrouter.ai/api/v1
+
+# Database Configuration (optional)
+DATABASE_URL=sqlite:///una_bot.db
+
+# ========================================
+# TELEGRAM GROUPS - 19 CATEGORIES
+# ========================================
+# Replace the placeholder IDs with your actual group IDs
+# Format: -1002xxxxxxxxx (supergroups) or -4xxxxxxxxx (regular groups)
+
+# 🏠 Smart Home / בית חכם
+# Keywords: בית, חכם, smart, home, automation
+GROUP_SMARTHOME=YOUR_SMARTHOME_GROUP_ID_HERE
+
+# 📱 Phone Accessories / אביזרים לנייד  
+# Keywords: נייד, פלאפון, אביזר, phone, mobile, accessories
+GROUP_PHONE_ACCESSORIES=YOUR_PHONE_ACCESSORIES_GROUP_ID_HERE
+
+# 🎯 Tactical Gear / ציוד טקטי
+# Keywords: טקטי, tactical, military, gear, equipment
+GROUP_TACTICAL=YOUR_TACTICAL_GROUP_ID_HERE
+
+# 🐕 Pets / עולם חיות
+# Keywords: חיות, כלב, חתול, pets, animals, dog, cat
+GROUP_PETS=YOUR_PETS_GROUP_ID_HERE
+
+# 💪 Fitness & Health / כושר ובריאות
+# Keywords: כושר, בריאות, fitness, health, sport, workout
+GROUP_FITNESS=YOUR_FITNESS_GROUP_ID_HERE
+
+# 🎁 Gifts / מתנות
+# Keywords: מתנות, מתנה, gifts, present, surprise
+GROUP_GIFTS=YOUR_GIFTS_GROUP_ID_HERE
+
+# 🏕️ Outdoor Gear / ציוד לטיולים
+# Keywords: טיול, outdoor, camping, hiking, nature
+GROUP_OUTDOOR_GEAR=YOUR_OUTDOOR_GEAR_GROUP_ID_HERE
+
+# 📚 Study Supplies / ציוד ללימודים
+# Keywords: לימוד, לימודים, ספר, study, school, education
+GROUP_STUDY=YOUR_STUDY_GROUP_ID_HERE
+
+# 🧸 Toys & Games / משחקים וצעצועים
+# Keywords: משחק, צעצוע, toys, games, kids, children
+GROUP_TOYS=YOUR_TOYS_GROUP_ID_HERE
+
+# 👗 Modesty & Beauty / צניעות ויופי
+# Keywords: צניעות, יופי, beauty, modest, fashion, women
+GROUP_MODESTY_BEAUTY=YOUR_MODESTY_BEAUTY_GROUP_ID_HERE
+
+# 🎮 Gaming / גיימינג
+# Keywords: גיימינג, gaming, computer, pc, console, games
+GROUP_GAMING=YOUR_GAMING_GROUP_ID_HERE
+
+# 🔧 Tools / כלי עבודה
+# Keywords: כלי, tools, work, professional, equipment
+GROUP_TOOLS=YOUR_TOOLS_GROUP_ID_HERE
+
+# 💄 Makeup / איפור לנשים
+# Keywords: איפור, makeup, cosmetics, beauty, women
+GROUP_MAKEUP=YOUR_MAKEUP_GROUP_ID_HERE
+
+# 🏢 Office & Home / משרד ובית
+# Keywords: משרד, office, home, furniture, organization
+GROUP_OFFICE_HOME=YOUR_OFFICE_HOME_GROUP_ID_HERE
+
+# 👔 Men's Clothing / אופנה לגברים
+# Keywords: גברים, אופנה, בגדים, men, clothing, fashion
+GROUP_MENS_CLOTHING=YOUR_MENS_CLOTHING_GROUP_ID_HERE
+
+# 🔥 Hebrew Deals / מבצעים בעברית
+# Keywords: מבצע, דיל, הנחה, deals, sale, discount
+GROUP_DEALS_HEB=YOUR_DEALS_HEB_GROUP_ID_HERE
+
+# 💥 English Deals / מבצעים באנגלית
+# Keywords: deals, sale, discount, bargain, offer
+GROUP_DEALS_EN=YOUR_DEALS_EN_GROUP_ID_HERE
+
+# 🤫 Secret Deals / מבצעים סודיים
+# Keywords: סודי, secret, exclusive, special, vip
+GROUP_SECRET_DEALS=YOUR_SECRET_DEALS_GROUP_ID_HERE
+
+# 🎣 Fishing Gear / ציוד דיגיטלי (or ציוד דייג)
+# Keywords: דייג, fishing, digital, equipment, gear
+GROUP_FISHING_GEAR=YOUR_FISHING_GEAR_GROUP_ID_HERE
+
+# ========================================
+# HOW TO GET YOUR GROUP IDs:
+# ========================================
+# 1. Run: python check_all_group_ids.py
+# 2. Add your bot to each group as admin
+# 3. Send any message in each group (even just "hi")
+# 4. The script will display the group ID
+# 5. Copy the IDs and replace the placeholders above
+# 6. Save this file as .env in your project root
+
+# ========================================
+# EXAMPLE GROUP ID FORMATS:
+# ========================================
+# Supergroups: -1002341908355
+# Regular groups: -4891575132
+# Private chats: 123456789 (not used for groups)
+
+# ========================================
+# TROUBLESHOOTING:
+# ========================================
+# ❌ "Chat not found" = Group ID changed, need new ID
+# ❌ "Bot was blocked" = Add bot to group as admin
+# ❌ "Not enough rights" = Give bot admin permissions
+# ❌ "Group migrated to supergroup" = Use new supergroup ID
+
+# ========================================
+# VALIDATION:
+# ========================================
+# After updating IDs, test with:
+# python -c "from settings import settings; print('Groups loaded:', len([g for g in settings.TELEGRAM_GROUPS.values() if g]))"
+# 
+# Or run your bot and use: /categories command
